@@ -1,0 +1,7 @@
+# Ignore all .env files EXCEPT client and server
+*.env
+!client/.env
+!server/.env
+
+# Ignore node_modules
+node_modules/
